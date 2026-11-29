@@ -5,11 +5,19 @@
       "this_week": 3,
       "last_week": 2,
       "total_30d": 13,
-      "boost": 1.6459,
+      "boost": 1.6167,
       "trend": "\u2191 heating"
     },
     {
       "city": "Saudi Arabia",
+      "this_week": 0,
+      "last_week": 0,
+      "total_30d": 2,
+      "boost": 0.9998,
+      "trend": "\u2192 stable"
+    },
+    {
+      "city": "Riyadh",
       "this_week": 0,
       "last_week": 0,
       "total_30d": 2,
@@ -23,15 +31,7 @@
       "total_30d": 2,
       "boost": 0.9998,
       "trend": "\u2192 stable"
-    },
-    {
-      "city": "Riyadh",
-      "this_week": 0,
-      "last_week": 0,
-      "total_30d": 2,
-      "boost": 0.9997,
-      "trend": "\u2192 stable"
     }
   ],
-  "generated_at": "2026-11-29T14:55:01.379317+00:00"
+  "generated_at": "2026-11-29T15:17:22.079543+00:00"
 }
