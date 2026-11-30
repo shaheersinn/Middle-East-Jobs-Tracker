@@ -5,7 +5,7 @@
       "this_week": 0,
       "last_week": 5,
       "total_30d": 13,
-      "boost": 1.3098,
+      "boost": 1.0978,
       "trend": "\u2193 cooling"
     },
     {
@@ -33,5 +33,5 @@
       "trend": "\u2192 stable"
     }
   ],
-  "generated_at": "2026-11-30T18:07:09.525582+00:00"
+  "generated_at": "2026-11-30T18:37:17.134276+00:00"
 }
