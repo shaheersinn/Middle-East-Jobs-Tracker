@@ -54,7 +54,7 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
 <body>
 <div class="header">
   <div class="header-left"><h1>⚖️ ME Legal Jobs Tracker</h1><p>US BigLaw associate openings &amp; ME expansion intelligence</p></div>
-  <div class="header-right">Updated 30 Nov 2026 18:37 UTC<br><a href="https://middle-east-jobs-tracker.vercel.app/" target="_blank">🖥 Live Dashboard</a></div>
+  <div class="header-right">Updated 02 Dec 2026 01:28 UTC<br><a href="https://middle-east-jobs-tracker.vercel.app/" target="_blank">🖥 Live Dashboard</a></div>
 </div>
 <div class="stats-bar">
   <div class="stat-box"><div class="val">0</div><div class="lbl">Active Firms</div></div>
@@ -62,12 +62,12 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
   <div class="stat-box"><div class="val">0</div><div class="lbl">Lateral Hires</div></div>
   <div class="stat-box"><div class="val">0</div><div class="lbl">Regulatory Filings</div></div>
   <div class="stat-box"><div class="val">151</div><div class="lbl">Total Jobs Logged</div></div>
-  <div class="stat-box ai-box"><div class="val">2259</div><div class="lbl">AI Training Cycles</div></div>
+  <div class="stat-box ai-box"><div class="val">2261</div><div class="lbl">AI Training Cycles</div></div>
 </div>
 
 <div class="section">
   <div class="section-title">📊 Top 4 ME Practice Areas in Demand</div>
-  <div class="top4-grid"><div class="top4-card" style="--t4c:#D4A83C"><div class="t4-medal">🥇</div><div class="t4-emoji">🤝</div><div class="t4-name">Corporate / M&A</div><div class="t4-stats"><span class="t4-count">8 signals</span><span class="t4-firms">3 firm(s)</span><span class="t4-trend trend-up">↑</span></div></div><div class="top4-card" style="--t4c:#5BA8D4"><div class="t4-medal">🥈</div><div class="t4-emoji">🏦</div><div class="t4-name">Banking & Finance</div><div class="t4-stats"><span class="t4-count">6 signals</span><span class="t4-firms">1 firm(s)</span><span class="t4-trend trend-dn">↓</span></div></div><div class="top4-card" style="--t4c:#A87ED4"><div class="t4-medal">🥉</div><div class="t4-emoji">📋</div><div class="t4-name">Regulatory & Compliance</div><div class="t4-stats"><span class="t4-count">2 signals</span><span class="t4-firms">1 firm(s)</span><span class="t4-trend trend-dn">↓</span></div></div><div class="top4-card" style="--t4c:#8A9BBD"><div class="t4-medal">4️⃣</div><div class="t4-emoji">🏗️</div><div class="t4-name">Project Finance & Infrastructure</div><div class="t4-stats"><span class="t4-count">2 signals</span><span class="t4-firms">1 firm(s)</span><span class="t4-trend trend-dn">↓</span></div></div></div>
+  <div class="top4-grid"><div class="top4-card" style="--t4c:#D4A83C"><div class="t4-medal">🥇</div><div class="t4-emoji">🤝</div><div class="t4-name">Corporate / M&A</div><div class="t4-stats"><span class="t4-count">8 signals</span><span class="t4-firms">3 firm(s)</span><span class="t4-trend trend-flat">→</span></div></div><div class="top4-card" style="--t4c:#5BA8D4"><div class="t4-medal">🥈</div><div class="t4-emoji">🏦</div><div class="t4-name">Banking & Finance</div><div class="t4-stats"><span class="t4-count">5 signals</span><span class="t4-firms">1 firm(s)</span><span class="t4-trend trend-dn">↓</span></div></div><div class="top4-card" style="--t4c:#A87ED4"><div class="t4-medal">🥉</div><div class="t4-emoji">📋</div><div class="t4-name">Regulatory & Compliance</div><div class="t4-stats"><span class="t4-count">2 signals</span><span class="t4-firms">1 firm(s)</span><span class="t4-trend trend-dn">↓</span></div></div></div>
 </div>
 
 <div class="charts-row">
@@ -100,7 +100,7 @@ a{color:var(--gold);text-decoration:none}a:hover{text-decoration:underline}
 
 <div class="footer">
   <span>ME Legal Jobs Tracker · <a href="https://middle-east-jobs-tracker.vercel.app/">Vercel Dashboard</a></span>
-  <span>AI self-training: 2259 cycles · Last: 2026-11-30</span>
+  <span>AI self-training: 2261 cycles · Last: 2026-12-02</span>
 </div>
 
 <script>
@@ -184,11 +184,11 @@ const geoCtx = document.getElementById('geoChart').getContext('2d');
 new Chart(geoCtx, {
   type: 'bar',
   data: {
-    labels: ["Dubai", "Saudi Arabia", "Riyadh", "Middle East"],
+    labels: ["Saudi Arabia", "Riyadh", "Dubai"],
     datasets: [{
       label: 'Signals this week',
-      data: [0, 0, 0, 0],
-      backgroundColor: ["#D45B5B", "#5BA8D4", "#5BA8D4", "#5BA8D4"],
+      data: [0, 0, 0],
+      backgroundColor: ["#5BA8D4", "#5BA8D4", "#D45B5B"],
       borderRadius: 5,
       borderWidth: 0,
     }]

@@ -17,21 +17,13 @@
       "trend": "\u2192 stable"
     },
     {
-      "city": "Middle East",
-      "this_week": 0,
-      "last_week": 0,
-      "total_30d": 2,
-      "boost": 0.9998,
-      "trend": "\u2192 stable"
-    },
-    {
       "city": "Dubai",
       "this_week": 0,
-      "last_week": 5,
+      "last_week": 4,
       "total_30d": 13,
-      "boost": 0.9282,
+      "boost": 0.7926,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2026-12-01T09:12:04.657980+00:00"
+  "generated_at": "2026-12-02T01:28:58.766135+00:00"
 }
