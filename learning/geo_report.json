@@ -1,14 +1,6 @@
 {
   "cities": [
     {
-      "city": "Saudi Arabia",
-      "this_week": 0,
-      "last_week": 0,
-      "total_30d": 2,
-      "boost": 0.9998,
-      "trend": "\u2192 stable"
-    },
-    {
       "city": "Riyadh",
       "this_week": 0,
       "last_week": 0,
@@ -21,9 +13,9 @@
       "this_week": 0,
       "last_week": 4,
       "total_30d": 13,
-      "boost": 0.6841,
+      "boost": 0.5973,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2026-12-02T07:28:56.265384+00:00"
+  "generated_at": "2026-12-03T06:49:34.339952+00:00"
 }
