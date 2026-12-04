@@ -1,6 +1,6 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 2.4503,
+    "Firm Careers Page": 2.4602,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
     "Google News": 0.2502,
@@ -10,13 +10,13 @@
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.7336,
+    "Corporate / M&A": 0.7069,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6046,
-    "Regulatory & Compliance": 0.6535,
+    "Regulatory & Compliance": 0.6428,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
     "Construction & Engineering": 0.601
@@ -38,27 +38,27 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.2947,
+    "finance": 1.2991,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5469,
+    "regulatory": 0.546,
     "restructuring": 0.2644,
-    "finance associate": 1.328,
+    "finance associate": 1.3257,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.1881,
-    "project finance": 1.6629,
-    "financial services regulatory": 0.5473
+    "structured finance": 1.1861,
+    "project finance": 1.6601,
+    "financial services regulatory": 0.5463
   },
-  "total_runs": 2266,
-  "last_trained": "2026-12-04T15:00:41.377176+00:00",
+  "total_runs": 2267,
+  "last_trained": "2026-12-04T16:36:04.169112+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -199,8 +199,8 @@
     "shearman": {
       "firm_name": "A&O Shearman",
       "this_week": 0,
-      "last_week": 5,
-      "this_month": 5,
+      "last_week": 4,
+      "this_month": 4,
       "acceleration": -1.0,
       "status": "decelerating"
     },
@@ -245,7 +245,7 @@
   },
   "partner_signal_ratio": 0.071,
   "geo_boosts": {
-    "Dubai": 0.4278,
+    "Dubai": 0.3922,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
     "Riyadh": 0.9998,
