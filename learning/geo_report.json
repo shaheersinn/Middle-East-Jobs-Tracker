@@ -10,12 +10,12 @@
     },
     {
       "city": "Dubai",
-      "this_week": 0,
+      "this_week": 2,
       "last_week": 3,
-      "total_30d": 13,
-      "boost": 0.341,
+      "total_30d": 15,
+      "boost": 0.4061,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2026-12-05T10:03:25.711346+00:00"
+  "generated_at": "2026-12-05T15:50:45.908990+00:00"
 }

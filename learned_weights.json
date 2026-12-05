@@ -1,6 +1,6 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 2.4746,
+    "Firm Careers Page": 2.4797,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
     "Google News": 0.2502,
@@ -10,13 +10,13 @@
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.6684,
+    "Corporate / M&A": 0.7347,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6046,
-    "Regulatory & Compliance": 0.6274,
+    "Regulatory & Compliance": 0.6219,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
     "Construction & Engineering": 0.601
@@ -38,27 +38,27 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.3054,
+    "finance": 1.3077,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5447,
+    "regulatory": 0.5442,
     "restructuring": 0.2644,
-    "finance associate": 1.3225,
+    "finance associate": 1.3213,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.1832,
-    "project finance": 1.656,
-    "financial services regulatory": 0.5449
+    "structured finance": 1.1822,
+    "project finance": 1.6545,
+    "financial services regulatory": 0.5444
   },
-  "total_runs": 2269,
-  "last_trained": "2026-12-05T10:03:25.711894+00:00",
+  "total_runs": 2270,
+  "last_trained": "2026-12-05T15:50:45.909723+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -198,10 +198,10 @@
     },
     "shearman": {
       "firm_name": "A&O Shearman",
-      "this_week": 0,
+      "this_week": 2,
       "last_week": 4,
-      "this_month": 4,
-      "acceleration": -1.0,
+      "this_month": 6,
+      "acceleration": -0.5,
       "status": "decelerating"
     },
     "reed_smith": {
@@ -238,14 +238,14 @@
     }
   },
   "seniority_distribution": {
-    "Associate": 0.5,
-    "Attorney / Lawyer": 0.214,
-    "Partner": 0.071,
-    "Senior Associate": 0.214
+    "Associate": 0.562,
+    "Attorney / Lawyer": 0.188,
+    "Partner": 0.062,
+    "Senior Associate": 0.188
   },
-  "partner_signal_ratio": 0.071,
+  "partner_signal_ratio": 0.062,
   "geo_boosts": {
-    "Dubai": 0.341,
+    "Dubai": 0.4061,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
     "Riyadh": 0.9998,
@@ -263,10 +263,9 @@
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.6632,
-    "2": 1.9977,
-    "5": 0.8362,
-    "6": 0.503
+    "1": 1.0072,
+    "5": 1.27,
+    "6": 0.7227
   },
   "dedup_confidence": {}
 }
