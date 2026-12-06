@@ -7,7 +7,7 @@
       "high_conf": 2,
       "this_week": 2,
       "last_week": 2,
-      "trend_boost": 0.7878
+      "trend_boost": 0.8302
     },
     {
       "department": "Banking & Finance",
@@ -25,7 +25,7 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 2,
-      "trend_boost": 0.6175
+      "trend_boost": 0.614
     }
   ],
   "all_depts": [
@@ -36,7 +36,7 @@
       "high_conf": 2,
       "this_week": 2,
       "last_week": 2,
-      "trend_boost": 0.7878
+      "trend_boost": 0.8302
     },
     {
       "department": "Banking & Finance",
@@ -54,8 +54,8 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 2,
-      "trend_boost": 0.6175
+      "trend_boost": 0.614
     }
   ],
-  "generated_at": "2026-12-05T19:47:03.505862+00:00"
+  "generated_at": "2026-12-06T01:24:56.893685+00:00"
 }
