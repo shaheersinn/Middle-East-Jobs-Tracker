@@ -1,6 +1,6 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 2.2667,
+    "Firm Careers Page": 2.0884,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
     "Google News": 0.2502,
@@ -10,13 +10,13 @@
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.8914,
+    "Corporate / M&A": 0.9131,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6046,
-    "Regulatory & Compliance": 0.609,
+    "Regulatory & Compliance": 0.6072,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
     "Construction & Engineering": 0.601
@@ -38,27 +38,27 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.3606,
+    "finance": 1.3994,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5369,
+    "regulatory": 0.5318,
     "restructuring": 0.2644,
-    "finance associate": 1.3662,
+    "finance associate": 1.4039,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.2341,
-    "project finance": 1.6323,
-    "financial services regulatory": 0.537
+    "structured finance": 1.2772,
+    "project finance": 1.6168,
+    "financial services regulatory": 0.5319
   },
-  "total_runs": 2274,
-  "last_trained": "2026-12-06T15:49:37.903791+00:00",
+  "total_runs": 2275,
+  "last_trained": "2026-12-06T18:27:34.780607+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -245,7 +245,7 @@
   },
   "partner_signal_ratio": 0.071,
   "geo_boosts": {
-    "Dubai": 0.56,
+    "Dubai": 0.5813,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
     "Riyadh": 0.9998,
