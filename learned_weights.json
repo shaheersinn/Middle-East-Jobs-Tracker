@@ -1,6 +1,6 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 1.8316,
+    "Firm Careers Page": 1.7403,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
     "Google News": 0.2502,
@@ -10,7 +10,7 @@
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.9444,
+    "Corporate / M&A": 0.9555,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
@@ -38,27 +38,27 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.4553,
+    "finance": 1.4752,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5244,
+    "regulatory": 0.5218,
     "restructuring": 0.2644,
-    "finance associate": 1.4582,
+    "finance associate": 1.4775,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.3393,
-    "project finance": 1.5945,
-    "financial services regulatory": 0.5245
+    "structured finance": 1.3614,
+    "project finance": 1.5865,
+    "financial services regulatory": 0.5219
   },
-  "total_runs": 2277,
-  "last_trained": "2026-12-07T10:53:16.130142+00:00",
+  "total_runs": 2278,
+  "last_trained": "2026-12-07T19:08:08.654366+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -199,10 +199,10 @@
     "shearman": {
       "firm_name": "A&O Shearman",
       "this_week": 2,
-      "last_week": 4,
-      "this_month": 6,
-      "acceleration": -0.5,
-      "status": "decelerating"
+      "last_week": 0,
+      "this_month": 2,
+      "acceleration": 2.0,
+      "status": "accelerating"
     },
     "reed_smith": {
       "firm_name": "Reed Smith LLP",
@@ -245,7 +245,7 @@
   },
   "partner_signal_ratio": 0.071,
   "geo_boosts": {
-    "Dubai": 0.6121,
+    "Dubai": 0.7297,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
     "Riyadh": 0.9998,

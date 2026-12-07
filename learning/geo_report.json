@@ -3,11 +3,11 @@
     {
       "city": "Dubai",
       "this_week": 2,
-      "last_week": 3,
+      "last_week": 0,
       "total_30d": 13,
-      "boost": 0.6121,
-      "trend": "\u2193 cooling"
+      "boost": 0.7297,
+      "trend": "\u2191 heating"
     }
   ],
-  "generated_at": "2026-12-07T10:53:16.129574+00:00"
+  "generated_at": "2026-12-07T19:08:08.653638+00:00"
 }
