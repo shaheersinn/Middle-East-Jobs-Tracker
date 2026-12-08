@@ -2,12 +2,12 @@
   "top4": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 6,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 2,
+      "signal_count": 7,
+      "firm_count": 2,
+      "high_conf": 1,
+      "this_week": 3,
       "last_week": 0,
-      "trend_boost": 0.9715
+      "trend_boost": 0.9772
     },
     {
       "department": "Banking & Finance",
@@ -31,12 +31,12 @@
   "all_depts": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 6,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 2,
+      "signal_count": 7,
+      "firm_count": 2,
+      "high_conf": 1,
+      "this_week": 3,
       "last_week": 0,
-      "trend_boost": 0.9715
+      "trend_boost": 0.9772
     },
     {
       "department": "Banking & Finance",
@@ -57,5 +57,5 @@
       "trend_boost": 0.6046
     }
   ],
-  "generated_at": "2026-12-08T12:43:58.613823+00:00"
+  "generated_at": "2026-12-08T18:19:36.328946+00:00"
 }
