@@ -1,21 +1,21 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 1.4947,
+    "Firm Careers Page": 1.6958,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.2502,
+    "Google News": 0.4118,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.9854,
+    "Corporate / M&A": 0.9883,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
-    "Arbitration & Disputes": 0.6046,
+    "Arbitration & Disputes": 0.6837,
     "Regulatory & Compliance": 0.6046,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
@@ -33,32 +33,33 @@
     "digital assets": 1.7732,
     "digital": 2.4774,
     "property": 0.7823,
-    "corporate": 1.4154,
+    "corporate": 1.1963,
     "energy": 0.2502,
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.5465,
+    "finance": 1.6358,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5207,
+    "regulatory": 0.5326,
     "restructuring": 0.2644,
-    "finance associate": 1.5472,
+    "finance associate": 1.6363,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.4374,
-    "project finance": 1.5829,
-    "financial services regulatory": 0.5207
+    "structured finance": 1.5465,
+    "project finance": 1.6649,
+    "financial services regulatory": 0.5326,
+    "litigation": 0.85
   },
-  "total_runs": 2283,
-  "last_trained": "2026-12-09T14:06:35.439259+00:00",
+  "total_runs": 2284,
+  "last_trained": "2026-12-09T20:31:16.173408+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -158,11 +159,11 @@
     },
     "paul_hastings": {
       "firm_name": "Paul Hastings LLP",
-      "this_week": 0,
-      "last_week": 1,
+      "this_week": 1,
+      "last_week": 0,
       "this_month": 1,
-      "acceleration": -1.0,
-      "status": "decelerating"
+      "acceleration": 1.0,
+      "status": "accelerating"
     },
     "greenberg_traurig": {
       "firm_name": "Greenberg Traurig LLP",
@@ -174,11 +175,11 @@
     },
     "kirkland": {
       "firm_name": "Kirkland & Ellis LLP",
-      "this_week": 0,
-      "last_week": 1,
+      "this_week": 1,
+      "last_week": 0,
       "this_month": 1,
-      "acceleration": -1.0,
-      "status": "decelerating"
+      "acceleration": 1.0,
+      "status": "accelerating"
     },
     "norton_rose": {
       "firm_name": "Norton Rose Fulbright US LLP",
@@ -214,10 +215,10 @@
     },
     "latham": {
       "firm_name": "Latham & Watkins LLP",
-      "this_week": 1,
+      "this_week": 2,
       "last_week": 0,
-      "this_month": 1,
-      "acceleration": 1.0,
+      "this_month": 2,
+      "acceleration": 2.0,
       "status": "accelerating"
     },
     "morgan_lewis": {
@@ -239,20 +240,20 @@
   },
   "seniority_distribution": {
     "Associate": 0.5,
-    "Attorney / Lawyer": 0.214,
-    "Partner": 0.071,
-    "Senior Associate": 0.214
+    "Attorney / Lawyer": 0.25,
+    "Partner": 0.083,
+    "Senior Associate": 0.167
   },
-  "partner_signal_ratio": 0.071,
+  "partner_signal_ratio": 0.083,
   "geo_boosts": {
-    "Dubai": 1.0459,
+    "Dubai": 1.0767,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.9998,
+    "Riyadh": 1.0598,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 0.9998,
+    "Dubai, Dubai, United Arab Emirates": 1.0198,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
@@ -263,10 +264,11 @@
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.7562,
-    "2": 1.7923,
-    "5": 0.8563,
-    "6": 0.5952
+    "1": 0.7842,
+    "2": 1.8587,
+    "3": 0.8518,
+    "5": 0.8881,
+    "6": 0.6172
   },
   "dedup_confidence": {}
 }
