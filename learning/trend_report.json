@@ -7,7 +7,7 @@
       "high_conf": 1,
       "this_week": 3,
       "last_week": 0,
-      "trend_boost": 0.9818
+      "trend_boost": 0.9854
     },
     {
       "department": "Banking & Finance",
@@ -36,7 +36,7 @@
       "high_conf": 1,
       "this_week": 3,
       "last_week": 0,
-      "trend_boost": 0.9818
+      "trend_boost": 0.9854
     },
     {
       "department": "Banking & Finance",
@@ -57,5 +57,5 @@
       "trend_boost": 0.6046
     }
   ],
-  "generated_at": "2026-12-09T00:29:57.101435+00:00"
+  "generated_at": "2026-12-09T14:06:35.438337+00:00"
 }

@@ -1,6 +1,6 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 1.5246,
+    "Firm Careers Page": 1.4947,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
     "Google News": 0.2502,
@@ -10,7 +10,7 @@
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.9818,
+    "Corporate / M&A": 0.9854,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
@@ -33,32 +33,32 @@
     "digital assets": 1.7732,
     "digital": 2.4774,
     "property": 0.7823,
-    "corporate": 1.6888,
+    "corporate": 1.4154,
     "energy": 0.2502,
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.5353,
+    "finance": 1.5465,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.52,
+    "regulatory": 0.5207,
     "restructuring": 0.2644,
-    "finance associate": 1.5362,
+    "finance associate": 1.5472,
     "offering": 1.1036,
     "AI": 1.5788,
     "corporate governance": 2.4998,
     "governance": 2.4998,
     "construction": 0.2743,
-    "structured finance": 1.4258,
-    "project finance": 1.5808,
-    "financial services regulatory": 0.52
+    "structured finance": 1.4374,
+    "project finance": 1.5829,
+    "financial services regulatory": 0.5207
   },
-  "total_runs": 2282,
-  "last_trained": "2026-12-09T00:29:57.102963+00:00",
+  "total_runs": 2283,
+  "last_trained": "2026-12-09T14:06:35.439259+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -245,7 +245,7 @@
   },
   "partner_signal_ratio": 0.071,
   "geo_boosts": {
-    "Dubai": 1.0074,
+    "Dubai": 1.0459,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
     "Riyadh": 0.9998,
@@ -263,10 +263,10 @@
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.7663,
-    "2": 1.8161,
-    "5": 0.8677,
-    "6": 0.5498
+    "1": 0.7562,
+    "2": 1.7923,
+    "5": 0.8563,
+    "6": 0.5952
   },
   "dedup_confidence": {}
 }
