@@ -7,7 +7,7 @@
       "high_conf": 3,
       "this_week": 5,
       "last_week": 0,
-      "trend_boost": 0.9883
+      "trend_boost": 0.9906
     },
     {
       "department": "Arbitration & Disputes",
@@ -16,7 +16,7 @@
       "high_conf": 0,
       "this_week": 1,
       "last_week": 0,
-      "trend_boost": 0.6837
+      "trend_boost": 0.747
     },
     {
       "department": "Regulatory & Compliance",
@@ -45,7 +45,7 @@
       "high_conf": 3,
       "this_week": 5,
       "last_week": 0,
-      "trend_boost": 0.9883
+      "trend_boost": 0.9906
     },
     {
       "department": "Arbitration & Disputes",
@@ -54,7 +54,7 @@
       "high_conf": 0,
       "this_week": 1,
       "last_week": 0,
-      "trend_boost": 0.6837
+      "trend_boost": 0.747
     },
     {
       "department": "Regulatory & Compliance",
@@ -75,5 +75,5 @@
       "trend_boost": 0.601
     }
   ],
-  "generated_at": "2026-12-09T20:31:16.171675+00:00"
+  "generated_at": "2026-12-10T06:01:43.757324+00:00"
 }
