@@ -1,21 +1,21 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 1.8566,
+    "Firm Careers Page": 1.8344,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.5411,
+    "Google News": 0.9329,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
     "Banking & Finance": 0.601,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 0.9906,
+    "Corporate / M&A": 0.9925,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
-    "Arbitration & Disputes": 0.747,
+    "Arbitration & Disputes": 0.7976,
     "Regulatory & Compliance": 0.6046,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
@@ -33,7 +33,7 @@
     "digital assets": 1.7732,
     "digital": 2.4774,
     "property": 0.7823,
-    "corporate": 1.021,
+    "corporate": 0.9943,
     "energy": 0.2502,
     "real estate": 0.2502,
     "banking and finance": 1.4412,
@@ -45,7 +45,7 @@
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.5422,
+    "regulatory": 0.7559,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
     "offering": 1.1036,
@@ -55,11 +55,11 @@
     "construction": 0.2743,
     "structured finance": 1.6338,
     "project finance": 1.7305,
-    "financial services regulatory": 0.5422,
-    "litigation": 0.73
+    "financial services regulatory": 0.7559,
+    "litigation": 0.6535
   },
-  "total_runs": 2285,
-  "last_trained": "2026-12-10T06:01:43.759174+00:00",
+  "total_runs": 2286,
+  "last_trained": "2026-12-10T22:07:58.422883+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -239,21 +239,20 @@
     }
   },
   "seniority_distribution": {
-    "Associate": 0.5,
-    "Attorney / Lawyer": 0.25,
-    "Partner": 0.083,
-    "Senior Associate": 0.167
+    "Associate": 0.556,
+    "Attorney / Lawyer": 0.333,
+    "Partner": 0.111
   },
-  "partner_signal_ratio": 0.083,
+  "partner_signal_ratio": 0.111,
   "geo_boosts": {
-    "Dubai": 1.1014,
+    "Dubai": 1.1211,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 1.1078,
+    "Riyadh": 1.1462,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 1.0358,
+    "Dubai, Dubai, United Arab Emirates": 1.0486,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },

@@ -5,15 +5,15 @@
       "this_week": 3,
       "last_week": 0,
       "total_30d": 3,
-      "boost": 1.1078,
+      "boost": 1.1462,
       "trend": "\u2191 heating"
     },
     {
       "city": "Dubai",
       "this_week": 2,
       "last_week": 0,
-      "total_30d": 10,
-      "boost": 1.1014,
+      "total_30d": 7,
+      "boost": 1.1211,
       "trend": "\u2191 heating"
     },
     {
@@ -21,9 +21,9 @@
       "this_week": 1,
       "last_week": 0,
       "total_30d": 2,
-      "boost": 1.0358,
+      "boost": 1.0486,
       "trend": "\u2191 heating"
     }
   ],
-  "generated_at": "2026-12-10T06:01:43.758128+00:00"
+  "generated_at": "2026-12-10T22:07:58.422021+00:00"
 }
