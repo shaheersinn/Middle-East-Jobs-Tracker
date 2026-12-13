@@ -1,21 +1,21 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 2.1428,
+    "Firm Careers Page": 2.2142,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 1.1874,
+    "Google News": 1.1224,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 0.7957,
+    "Banking & Finance": 0.8366,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.0576,
+    "Corporate / M&A": 1.1061,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
     "Project Finance & Infrastructure": 0.6008,
     "Energy & Natural Resources": 0.6002,
-    "Arbitration & Disputes": 0.9337,
+    "Arbitration & Disputes": 0.947,
     "Regulatory & Compliance": 0.6046,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
@@ -33,7 +33,7 @@
     "digital assets": 1.7732,
     "digital": 2.4774,
     "property": 0.7823,
-    "corporate": 0.6155,
+    "corporate": 0.5441,
     "energy": 0.2502,
     "real estate": 0.2502,
     "banking and finance": 1.4412,
@@ -45,7 +45,7 @@
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.7732,
+    "regulatory": 0.7123,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
     "offering": 1.1036,
@@ -55,11 +55,11 @@
     "construction": 0.2743,
     "structured finance": 1.6338,
     "project finance": 1.7305,
-    "financial services regulatory": 0.7732,
-    "litigation": 0.4002
+    "financial services regulatory": 0.7123,
+    "litigation": 0.3702
   },
-  "total_runs": 2291,
-  "last_trained": "2026-12-12T21:46:02.442713+00:00",
+  "total_runs": 2292,
+  "last_trained": "2026-12-13T01:44:33.650636+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -245,14 +245,14 @@
   },
   "partner_signal_ratio": 0.1,
   "geo_boosts": {
-    "Dubai": 1.063,
+    "Dubai": 0.9504,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 1.2496,
+    "Riyadh": 1.2597,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 1.0832,
+    "Dubai, Dubai, United Arab Emirates": 1.0866,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
