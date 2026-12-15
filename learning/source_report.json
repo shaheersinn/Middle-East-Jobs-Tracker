@@ -7,7 +7,16 @@
       "avg_score": 3.25,
       "hire_signals": 0,
       "last_seen": "2026-12-11",
-      "multiplier": 2.3537
+      "multiplier": 2.383
+    },
+    {
+      "source": "LinkedIn",
+      "total_signals": 3,
+      "firm_coverage": 3,
+      "avg_score": 0.68,
+      "hire_signals": 0,
+      "last_seen": "2026-12-15",
+      "multiplier": 0.2502
     },
     {
       "source": "Google News",
@@ -16,18 +25,9 @@
       "avg_score": 1.4,
       "hire_signals": 3,
       "last_seen": "2026-12-09",
-      "multiplier": 0.9955
-    },
-    {
-      "source": "LinkedIn",
-      "total_signals": 2,
-      "firm_coverage": 2,
-      "avg_score": 0.71,
-      "hire_signals": 0,
-      "last_seen": "2026-12-09",
-      "multiplier": 0.2502
+      "multiplier": 0.9724
     }
   ],
   "total_active": 3,
-  "generated_at": "2026-12-14T06:00:28.197799+00:00"
+  "generated_at": "2026-12-15T00:50:28.368732+00:00"
 }
