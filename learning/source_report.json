@@ -2,12 +2,12 @@
   "sources": [
     {
       "source": "Firm Careers Page",
-      "total_signals": 11,
+      "total_signals": 12,
       "firm_coverage": 1,
-      "avg_score": 5.63,
+      "avg_score": 6.26,
       "hire_signals": 0,
       "last_seen": "2026-12-16",
-      "multiplier": 2.4521
+      "multiplier": 2.4617
     },
     {
       "source": "LinkedIn",
@@ -25,9 +25,9 @@
       "avg_score": 1.4,
       "hire_signals": 3,
       "last_seen": "2026-12-09",
-      "multiplier": 0.8086
+      "multiplier": 0.7549
     }
   ],
   "total_active": 3,
-  "generated_at": "2026-12-16T13:05:29.193224+00:00"
+  "generated_at": "2026-12-16T16:52:21.695652+00:00"
 }
