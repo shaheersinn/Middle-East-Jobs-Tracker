@@ -7,7 +7,7 @@
       "avg_score": 6.26,
       "hire_signals": 0,
       "last_seen": "2026-12-16",
-      "multiplier": 2.4755
+      "multiplier": 2.4804
     },
     {
       "source": "LinkedIn",
@@ -25,9 +25,9 @@
       "avg_score": 1.4,
       "hire_signals": 3,
       "last_seen": "2026-12-09",
-      "multiplier": 0.6775
+      "multiplier": 0.65
     }
   ],
   "total_active": 3,
-  "generated_at": "2026-12-17T02:09:07.876629+00:00"
+  "generated_at": "2026-12-17T10:43:48.700156+00:00"
 }
