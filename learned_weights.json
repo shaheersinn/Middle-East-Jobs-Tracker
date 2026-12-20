@@ -1,21 +1,21 @@
 {
   "source_multipliers": {
-    "Firm Careers Page": 2.4994,
+    "Firm Careers Page": 2.4995,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.5534,
+    "Google News": 0.554,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 1.9984,
+    "Banking & Finance": 2.0387,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.1989,
+    "Corporate / M&A": 1.2391,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.9888,
+    "Project Finance & Infrastructure": 0.991,
     "Energy & Natural Resources": 0.6002,
-    "Arbitration & Disputes": 0.6056,
+    "Arbitration & Disputes": 0.6045,
     "Regulatory & Compliance": 0.6046,
     "Restructuring & Insolvency": 0.6002,
     "Employment & Labour": 0.6002,
@@ -33,19 +33,19 @@
     "digital assets": 1.7732,
     "digital": 2.4774,
     "property": 0.7823,
-    "corporate": 0.2506,
+    "corporate": 0.2505,
     "energy": 0.2502,
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 2.0133,
+    "finance": 2.0132,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
     "m&a": 0.2648,
-    "regulatory": 0.3045,
+    "regulatory": 0.3041,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
     "offering": 1.1036,
@@ -55,12 +55,12 @@
     "construction": 0.2743,
     "structured finance": 1.6338,
     "project finance": 1.7305,
-    "financial services regulatory": 0.3045,
+    "financial services regulatory": 0.3041,
     "litigation": 0.2502,
-    "leveraged finance": 1.9056
+    "leveraged finance": 1.9064
   },
-  "total_runs": 2320,
-  "last_trained": "2026-12-20T09:52:22.788680+00:00",
+  "total_runs": 2321,
+  "last_trained": "2026-12-20T11:48:37.634962+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -249,29 +249,29 @@
   },
   "partner_signal_ratio": 0.056,
   "geo_boosts": {
-    "Dubai": 2.3631,
+    "Dubai": 2.3905,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.271,
+    "Riyadh": 0.2668,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 1.5534,
+    "Dubai, Dubai, United Arab Emirates": 1.6427,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
   "cross_firm_boosts": {
-    "Corporate / M&A": 1.0903,
+    "Corporate / M&A": 1.0882,
     "Real Estate": 1.0798,
     "Energy & Natural Resources": 1.0731,
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.535,
-    "2": 1.0687,
-    "3": 1.8308,
-    "5": 1.195,
-    "6": 0.3705
+    "1": 0.494,
+    "2": 0.9868,
+    "3": 2.0738,
+    "5": 1.1033,
+    "6": 0.3421
   },
   "dedup_confidence": {}
 }
