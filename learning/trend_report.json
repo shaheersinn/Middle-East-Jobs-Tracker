@@ -7,7 +7,7 @@
       "high_conf": 3,
       "this_week": 5,
       "last_week": 3,
-      "trend_boost": 1.2713
+      "trend_boost": 1.297
     },
     {
       "department": "Banking & Finance",
@@ -16,7 +16,7 @@
       "high_conf": 0,
       "this_week": 3,
       "last_week": 1,
-      "trend_boost": 2.071
+      "trend_boost": 2.0968
     },
     {
       "department": "Regulatory & Compliance",
@@ -36,7 +36,7 @@
       "high_conf": 3,
       "this_week": 5,
       "last_week": 3,
-      "trend_boost": 1.2713
+      "trend_boost": 1.297
     },
     {
       "department": "Banking & Finance",
@@ -45,7 +45,7 @@
       "high_conf": 0,
       "this_week": 3,
       "last_week": 1,
-      "trend_boost": 2.071
+      "trend_boost": 2.0968
     },
     {
       "department": "Regulatory & Compliance",
@@ -57,5 +57,5 @@
       "trend_boost": 0.6046
     }
   ],
-  "generated_at": "2026-12-20T15:30:34.006440+00:00"
+  "generated_at": "2026-12-20T19:44:23.503814+00:00"
 }
