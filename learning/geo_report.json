@@ -5,7 +5,7 @@
       "this_week": 6,
       "last_week": 1,
       "total_30d": 12,
-      "boost": 2.4551,
+      "boost": 2.4641,
       "trend": "\u2191 heating"
     },
     {
@@ -13,7 +13,7 @@
       "this_week": 2,
       "last_week": 1,
       "total_30d": 4,
-      "boost": 1.8537,
+      "boost": 1.883,
       "trend": "\u2191 heating"
     },
     {
@@ -21,9 +21,9 @@
       "this_week": 0,
       "last_week": 3,
       "total_30d": 3,
-      "boost": 0.2569,
+      "boost": 0.2555,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2026-12-21T03:41:19.840661+00:00"
+  "generated_at": "2026-12-21T11:27:23.497266+00:00"
 }
