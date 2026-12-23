@@ -2,12 +2,12 @@
   "top4": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 17,
+      "signal_count": 15,
       "firm_count": 5,
       "high_conf": 3,
       "this_week": 8,
-      "last_week": 4,
-      "trend_boost": 1.6771
+      "last_week": 2,
+      "trend_boost": 1.8417
     },
     {
       "department": "Banking & Finance",
@@ -16,27 +16,18 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 4,
-      "trend_boost": 1.452
-    },
-    {
-      "department": "Regulatory & Compliance",
-      "signal_count": 2,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 0,
-      "last_week": 0,
-      "trend_boost": 0.6046
+      "trend_boost": 1.2816
     }
   ],
   "all_depts": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 17,
+      "signal_count": 15,
       "firm_count": 5,
       "high_conf": 3,
       "this_week": 8,
-      "last_week": 4,
-      "trend_boost": 1.6771
+      "last_week": 2,
+      "trend_boost": 1.8417
     },
     {
       "department": "Banking & Finance",
@@ -45,17 +36,8 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 4,
-      "trend_boost": 1.452
-    },
-    {
-      "department": "Regulatory & Compliance",
-      "signal_count": 2,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 0,
-      "last_week": 0,
-      "trend_boost": 0.6046
+      "trend_boost": 1.2816
     }
   ],
-  "generated_at": "2026-12-23T16:58:49.576701+00:00"
+  "generated_at": "2026-12-23T22:29:41.148098+00:00"
 }

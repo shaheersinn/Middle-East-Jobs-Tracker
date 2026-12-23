@@ -3,17 +3,17 @@
     "Firm Careers Page": 2.4998,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.511,
+    "Google News": 0.5047,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 1.452,
+    "Banking & Finance": 1.2816,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.6771,
+    "Corporate / M&A": 1.8417,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.9997,
+    "Project Finance & Infrastructure": 0.9998,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6002,
     "Regulatory & Compliance": 0.6046,
@@ -38,13 +38,13 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.791,
+    "finance": 1.7264,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
-    "m&a": 0.9301,
+    "m&a": 0.929,
     "regulatory": 0.2691,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
@@ -57,11 +57,11 @@
     "project finance": 1.7305,
     "financial services regulatory": 0.2691,
     "litigation": 0.2502,
-    "leveraged finance": 1.6993,
-    "public m&a": 1.5971
+    "leveraged finance": 1.638,
+    "public m&a": 1.5855
   },
-  "total_runs": 2336,
-  "last_trained": "2026-12-23T16:58:49.578314+00:00",
+  "total_runs": 2337,
+  "last_trained": "2026-12-23T22:29:41.149407+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -241,28 +241,26 @@
     }
   },
   "seniority_distribution": {
-    "Associate": 0.545,
-    "Attorney / Lawyer": 0.091,
-    "Counsel": 0.091,
-    "Mid-Level Associate": 0.045,
-    "Partner": 0.045,
-    "Senior Associate": 0.182
+    "Associate": 0.611,
+    "Counsel": 0.111,
+    "Mid-Level Associate": 0.056,
+    "Senior Associate": 0.222
   },
-  "partner_signal_ratio": 0.045,
+  "partner_signal_ratio": 0,
   "geo_boosts": {
-    "Dubai": 2.1322,
+    "Dubai": 1.9858,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.2506,
+    "Riyadh": 0.4005,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 1.9874,
+    "Dubai, Dubai, United Arab Emirates": 1.8299,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
   "cross_firm_boosts": {
-    "Corporate / M&A": 1.0803,
+    "Corporate / M&A": 1.0802,
     "Real Estate": 1.0798,
     "Energy & Natural Resources": 1.0731,
     "Banking & Finance": 1.0798
