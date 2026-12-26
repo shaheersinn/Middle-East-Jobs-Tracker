@@ -1,29 +1,29 @@
 {
   "cities": [
     {
-      "city": "Dubai, Dubai, United Arab Emirates",
-      "this_week": 2,
-      "last_week": 0,
-      "total_30d": 3,
-      "boost": 1.2542,
-      "trend": "\u2191 heating"
-    },
-    {
       "city": "Dubai",
       "this_week": 7,
       "last_week": 6,
       "total_30d": 16,
-      "boost": 1.1062,
+      "boost": 1.1183,
       "trend": "\u2191 heating"
+    },
+    {
+      "city": "Dubai, Dubai, United Arab Emirates",
+      "this_week": 0,
+      "last_week": 2,
+      "total_30d": 3,
+      "boost": 1.0534,
+      "trend": "\u2193 cooling"
     },
     {
       "city": "Riyadh",
       "this_week": 0,
       "last_week": 0,
       "total_30d": 3,
-      "boost": 0.9485,
+      "boost": 0.9588,
       "trend": "\u2192 stable"
     }
   ],
-  "generated_at": "2026-12-26T04:16:55.413044+00:00"
+  "generated_at": "2026-12-26T12:18:11.710372+00:00"
 }
