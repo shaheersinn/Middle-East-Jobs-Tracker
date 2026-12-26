@@ -11,11 +11,11 @@
     },
     {
       "source": "LinkedIn",
-      "total_signals": 4,
-      "firm_coverage": 3,
-      "avg_score": 0.53,
+      "total_signals": 5,
+      "firm_coverage": 4,
+      "avg_score": 0.7,
       "hire_signals": 0,
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-26",
       "multiplier": 0.2502
     },
     {
@@ -25,9 +25,9 @@
       "avg_score": 1.4,
       "hire_signals": 3,
       "last_seen": "2026-12-09",
-      "multiplier": 0.4943
+      "multiplier": 0.4859
     }
   ],
   "total_active": 3,
-  "generated_at": "2026-12-26T12:18:11.710184+00:00"
+  "generated_at": "2026-12-26T12:40:22.963357+00:00"
 }
