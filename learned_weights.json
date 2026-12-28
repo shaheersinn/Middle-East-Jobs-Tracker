@@ -3,17 +3,17 @@
     "Firm Careers Page": 2.4998,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.458,
+    "Google News": 0.4569,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 0.6062,
+    "Banking & Finance": 0.605,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.4373,
+    "Corporate / M&A": 1.4218,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.6046,
+    "Project Finance & Infrastructure": 0.6037,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6002,
     "Regulatory & Compliance": 0.6046,
@@ -44,7 +44,7 @@
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
-    "m&a": 0.8245,
+    "m&a": 0.824,
     "regulatory": 0.2691,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
@@ -58,10 +58,10 @@
     "financial services regulatory": 0.2691,
     "litigation": 0.2502,
     "leveraged finance": 1.4628,
-    "public m&a": 1.6143
+    "public m&a": 1.6147
   },
-  "total_runs": 2358,
-  "last_trained": "2026-12-28T01:54:32.145016+00:00",
+  "total_runs": 2359,
+  "last_trained": "2026-12-28T09:13:51.271412+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -249,14 +249,14 @@
   },
   "partner_signal_ratio": 0,
   "geo_boosts": {
-    "Dubai": 1.1602,
+    "Dubai": 1.1615,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.9945,
+    "Riyadh": 0.9956,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 0.5743,
+    "Dubai, Dubai, United Arab Emirates": 0.5594,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
