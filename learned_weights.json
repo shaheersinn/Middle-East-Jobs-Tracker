@@ -3,17 +3,17 @@
     "Firm Careers Page": 2.4998,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.4547,
+    "Google News": 0.4542,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 0.6026,
+    "Banking & Finance": 0.6021,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.2159,
+    "Corporate / M&A": 1.1194,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.6019,
+    "Project Finance & Infrastructure": 0.6015,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6002,
     "Regulatory & Compliance": 0.6046,
@@ -44,7 +44,7 @@
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
-    "m&a": 0.8229,
+    "m&a": 0.8227,
     "regulatory": 0.2691,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
@@ -58,10 +58,10 @@
     "financial services regulatory": 0.2691,
     "litigation": 0.2502,
     "leveraged finance": 1.4628,
-    "public m&a": 1.6154
+    "public m&a": 1.6155
   },
-  "total_runs": 2362,
-  "last_trained": "2026-12-29T04:06:13.596616+00:00",
+  "total_runs": 2363,
+  "last_trained": "2026-12-29T14:25:59.282833+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -201,10 +201,10 @@
     },
     "shearman": {
       "firm_name": "A&O Shearman",
-      "this_week": 5,
-      "last_week": 8,
+      "this_week": 2,
+      "last_week": 11,
       "this_month": 13,
-      "acceleration": -0.375,
+      "acceleration": -0.818,
       "status": "decelerating"
     },
     "reed_smith": {
@@ -249,14 +249,14 @@
   },
   "partner_signal_ratio": 0,
   "geo_boosts": {
-    "Dubai": 0.8997,
+    "Dubai": 0.7698,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.9978,
+    "Riyadh": 0.9982,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 0.5304,
+    "Dubai, Dubai, United Arab Emirates": 0.5243,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
@@ -267,10 +267,10 @@
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.5105,
-    "2": 1.5398,
-    "3": 1.7179,
-    "5": 1.0227,
+    "1": 0.5012,
+    "2": 1.512,
+    "3": 1.6868,
+    "5": 1.0947,
     "6": 0.25
   },
   "dedup_confidence": {}
