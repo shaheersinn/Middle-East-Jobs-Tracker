@@ -3,17 +3,17 @@
     "Firm Careers Page": 2.4998,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.4553,
+    "Google News": 0.4547,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 0.6032,
+    "Banking & Finance": 0.6026,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.2699,
+    "Corporate / M&A": 1.2159,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.6024,
+    "Project Finance & Infrastructure": 0.6019,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6002,
     "Regulatory & Compliance": 0.6046,
@@ -44,7 +44,7 @@
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
-    "m&a": 0.8232,
+    "m&a": 0.8229,
     "regulatory": 0.2691,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
@@ -58,10 +58,10 @@
     "financial services regulatory": 0.2691,
     "litigation": 0.2502,
     "leveraged finance": 1.4628,
-    "public m&a": 1.6152
+    "public m&a": 1.6154
   },
-  "total_runs": 2361,
-  "last_trained": "2026-12-28T20:33:21.186956+00:00",
+  "total_runs": 2362,
+  "last_trained": "2026-12-29T04:06:13.596616+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -106,8 +106,8 @@
     "omelveny": {
       "firm_name": "O'Melveny & Myers LLP",
       "this_week": 0,
-      "last_week": 2,
-      "this_month": 2,
+      "last_week": 1,
+      "this_month": 1,
       "acceleration": -1.0,
       "status": "decelerating"
     },
@@ -249,14 +249,14 @@
   },
   "partner_signal_ratio": 0,
   "geo_boosts": {
-    "Dubai": 0.9684,
+    "Dubai": 0.8997,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.9972,
+    "Riyadh": 0.9978,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 0.538,
+    "Dubai, Dubai, United Arab Emirates": 0.5304,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
