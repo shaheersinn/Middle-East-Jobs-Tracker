@@ -7,16 +7,7 @@
       "high_conf": 3,
       "this_week": 4,
       "last_week": 9,
-      "trend_boost": 1.0511
-    },
-    {
-      "department": "Banking & Finance",
-      "signal_count": 4,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 0,
-      "last_week": 3,
-      "trend_boost": 0.6017
+      "trend_boost": 0.9964
     },
     {
       "department": "Project Finance & Infrastructure",
@@ -25,7 +16,16 @@
       "high_conf": 0,
       "this_week": 2,
       "last_week": 1,
-      "trend_boost": 0.8012
+      "trend_boost": 0.961
+    },
+    {
+      "department": "Banking & Finance",
+      "signal_count": 4,
+      "firm_count": 1,
+      "high_conf": 0,
+      "this_week": 0,
+      "last_week": 3,
+      "trend_boost": 0.6014
     }
   ],
   "all_depts": [
@@ -36,16 +36,7 @@
       "high_conf": 3,
       "this_week": 4,
       "last_week": 9,
-      "trend_boost": 1.0511
-    },
-    {
-      "department": "Banking & Finance",
-      "signal_count": 4,
-      "firm_count": 1,
-      "high_conf": 0,
-      "this_week": 0,
-      "last_week": 3,
-      "trend_boost": 0.6017
+      "trend_boost": 0.9964
     },
     {
       "department": "Project Finance & Infrastructure",
@@ -54,8 +45,17 @@
       "high_conf": 0,
       "this_week": 2,
       "last_week": 1,
-      "trend_boost": 0.8012
+      "trend_boost": 0.961
+    },
+    {
+      "department": "Banking & Finance",
+      "signal_count": 4,
+      "firm_count": 1,
+      "high_conf": 0,
+      "this_week": 0,
+      "last_week": 3,
+      "trend_boost": 0.6014
     }
   ],
-  "generated_at": "2026-12-29T14:46:18.207368+00:00"
+  "generated_at": "2026-12-29T21:59:29.291059+00:00"
 }
