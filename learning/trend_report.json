@@ -2,12 +2,12 @@
   "top4": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 18,
-      "firm_count": 6,
+      "signal_count": 19,
+      "firm_count": 7,
       "high_conf": 3,
-      "this_week": 3,
+      "this_week": 4,
       "last_week": 9,
-      "trend_boost": 1.1194
+      "trend_boost": 1.0511
     },
     {
       "department": "Banking & Finance",
@@ -16,18 +16,27 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 3,
-      "trend_boost": 0.6021
+      "trend_boost": 0.6017
+    },
+    {
+      "department": "Project Finance & Infrastructure",
+      "signal_count": 3,
+      "firm_count": 1,
+      "high_conf": 0,
+      "this_week": 2,
+      "last_week": 1,
+      "trend_boost": 0.8012
     }
   ],
   "all_depts": [
     {
       "department": "Corporate / M&A",
-      "signal_count": 18,
-      "firm_count": 6,
+      "signal_count": 19,
+      "firm_count": 7,
       "high_conf": 3,
-      "this_week": 3,
+      "this_week": 4,
       "last_week": 9,
-      "trend_boost": 1.1194
+      "trend_boost": 1.0511
     },
     {
       "department": "Banking & Finance",
@@ -36,8 +45,17 @@
       "high_conf": 0,
       "this_week": 0,
       "last_week": 3,
-      "trend_boost": 0.6021
+      "trend_boost": 0.6017
+    },
+    {
+      "department": "Project Finance & Infrastructure",
+      "signal_count": 3,
+      "firm_count": 1,
+      "high_conf": 0,
+      "this_week": 2,
+      "last_week": 1,
+      "trend_boost": 0.8012
     }
   ],
-  "generated_at": "2026-12-29T14:25:59.281019+00:00"
+  "generated_at": "2026-12-29T14:46:18.207368+00:00"
 }

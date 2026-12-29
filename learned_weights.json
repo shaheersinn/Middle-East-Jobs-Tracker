@@ -3,17 +3,17 @@
     "Firm Careers Page": 2.4998,
     "Website Monitor": 0.6331,
     "Recruiter": 2.4998,
-    "Google News": 0.4542,
+    "Google News": 0.4515,
     "LinkedIn": 0.2502,
     "RSS:Legal Business": 0.2502
   },
   "dept_trend_boosts": {
-    "Banking & Finance": 0.6021,
+    "Banking & Finance": 0.6017,
     "Capital Markets": 0.6006,
-    "Corporate / M&A": 1.1194,
+    "Corporate / M&A": 1.0511,
     "Data Privacy & Technology": 0.6002,
     "Real Estate": 0.6002,
-    "Project Finance & Infrastructure": 0.6015,
+    "Project Finance & Infrastructure": 0.8012,
     "Energy & Natural Resources": 0.6002,
     "Arbitration & Disputes": 0.6002,
     "Regulatory & Compliance": 0.6046,
@@ -38,13 +38,13 @@
     "real estate": 0.2502,
     "banking and finance": 1.4412,
     "banking": 0.6859,
-    "finance": 1.5416,
+    "finance": 1.5175,
     "data privacy": 1.5788,
     "technology": 2.4774,
     "acquisition": 0.2502,
     "disputes associate": 2.4998,
     "deal": 0.421,
-    "m&a": 0.8227,
+    "m&a": 0.8097,
     "regulatory": 0.2691,
     "restructuring": 0.2644,
     "finance associate": 1.7076,
@@ -54,14 +54,16 @@
     "governance": 2.4998,
     "construction": 0.2743,
     "structured finance": 1.6338,
-    "project finance": 1.7305,
+    "project finance": 1.6468,
     "financial services regulatory": 0.2691,
     "litigation": 0.2502,
-    "leveraged finance": 1.4628,
-    "public m&a": 1.6155
+    "leveraged finance": 1.44,
+    "public m&a": 1.5904,
+    "project": 0.9979,
+    "project development": 1.0624
   },
-  "total_runs": 2363,
-  "last_trained": "2026-12-29T14:25:59.282833+00:00",
+  "total_runs": 2364,
+  "last_trained": "2026-12-29T14:46:18.208880+00:00",
   "firm_velocity": {
     "baker_mckenzie": {
       "firm_name": "Baker McKenzie",
@@ -145,11 +147,11 @@
     },
     "hogan_lovells": {
       "firm_name": "Hogan Lovells US LLP",
-      "this_week": 0,
-      "last_week": 1,
+      "this_week": 1,
+      "last_week": 0,
       "this_month": 1,
-      "acceleration": -1.0,
-      "status": "decelerating"
+      "acceleration": 1.0,
+      "status": "accelerating"
     },
     "mcdermott": {
       "firm_name": "McDermott Will & Emery LLP",
@@ -201,10 +203,10 @@
     },
     "shearman": {
       "firm_name": "A&O Shearman",
-      "this_week": 2,
+      "this_week": 4,
       "last_week": 11,
-      "this_month": 13,
-      "acceleration": -0.818,
+      "this_month": 15,
+      "acceleration": -0.636,
       "status": "decelerating"
     },
     "reed_smith": {
@@ -241,22 +243,22 @@
     }
   },
   "seniority_distribution": {
-    "Associate": 0.524,
-    "Attorney / Lawyer": 0.095,
-    "Counsel": 0.095,
-    "Mid-Level Associate": 0.048,
-    "Senior Associate": 0.238
+    "Associate": 0.542,
+    "Attorney / Lawyer": 0.125,
+    "Counsel": 0.083,
+    "Mid-Level Associate": 0.042,
+    "Senior Associate": 0.208
   },
   "partner_signal_ratio": 0,
   "geo_boosts": {
-    "Dubai": 0.7698,
+    "Dubai": 0.6886,
     "United Arab Emirates": 0.9998,
     "Abu Dhabi": 0.9998,
-    "Riyadh": 0.9982,
+    "Riyadh": 0.9986,
     "UAE": 1.0991,
     "Middle East": 0.9998,
     "Dubai, United Arab Emirates": 0.9994,
-    "Dubai, Dubai, United Arab Emirates": 0.5243,
+    "Dubai, Dubai, United Arab Emirates": 0.5194,
     "Saudi Arabia": 0.9998,
     "Oman": 0.2739
   },
@@ -267,10 +269,10 @@
     "Banking & Finance": 1.0798
   },
   "time_patterns": {
-    "1": 0.5012,
-    "2": 1.512,
-    "3": 1.6868,
-    "5": 1.0947,
+    "1": 0.4844,
+    "2": 1.6293,
+    "3": 1.6301,
+    "5": 1.0578,
     "6": 0.25
   },
   "dedup_confidence": {}
