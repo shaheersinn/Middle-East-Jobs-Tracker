@@ -13,7 +13,7 @@
       "this_week": 3,
       "last_week": 6,
       "total_30d": 18,
-      "boost": 0.5344,
+      "boost": 0.5275,
       "trend": "\u2193 cooling"
     },
     {
@@ -21,9 +21,9 @@
       "this_week": 1,
       "last_week": 2,
       "total_30d": 4,
-      "boost": 0.5021,
+      "boost": 0.5017,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2026-12-31T23:03:26.831593+00:00"
+  "generated_at": "2027-01-01T05:00:57.478693+00:00"
 }
