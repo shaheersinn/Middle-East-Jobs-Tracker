@@ -9,21 +9,21 @@
       "trend": "\u2192 stable"
     },
     {
-      "city": "Dubai, Dubai, United Arab Emirates",
-      "this_week": 1,
-      "last_week": 2,
-      "total_30d": 4,
-      "boost": 0.5006,
+      "city": "Dubai",
+      "this_week": 5,
+      "last_week": 7,
+      "total_30d": 21,
+      "boost": 0.5022,
       "trend": "\u2193 cooling"
     },
     {
-      "city": "Dubai",
-      "this_week": 3,
-      "last_week": 7,
-      "total_30d": 19,
-      "boost": 0.4492,
+      "city": "Dubai, Dubai, United Arab Emirates",
+      "this_week": 0,
+      "last_week": 1,
+      "total_30d": 4,
+      "boost": 0.4505,
       "trend": "\u2193 cooling"
     }
   ],
-  "generated_at": "2027-01-02T11:02:10.443154+00:00"
+  "generated_at": "2027-01-02T13:23:33.554642+00:00"
 }
