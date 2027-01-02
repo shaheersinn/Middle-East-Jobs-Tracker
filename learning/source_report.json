@@ -25,7 +25,7 @@
       "avg_score": 1.4,
       "hire_signals": 3,
       "last_seen": "2026-12-09",
-      "multiplier": 0.4458
+      "multiplier": 0.4467
     },
     {
       "source": "Website Monitor",
@@ -38,5 +38,5 @@
     }
   ],
   "total_active": 4,
-  "generated_at": "2027-01-02T02:23:25.416934+00:00"
+  "generated_at": "2027-01-02T11:02:10.442798+00:00"
 }
